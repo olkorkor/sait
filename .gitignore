@@ -1,0 +1,57 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Build outputs
+dist/
+build/
+*.local
+
+# Environment files
+.env
+.env.local
+.env.*.local
+frontend/.env
+frontend/.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+coverage/
+.nyc_output/
+
+# PocketBase data
+backend/pb_data/
+backend/pb_data/*
+
+# Docker
+.docker/
+
+# Vercel
+.vercel/
+
+# Turbo
+.turbo/
+
+# TypeScript cache
+*.tsbuildinfo
+
+# Misc
+*.pem
+.cache/
